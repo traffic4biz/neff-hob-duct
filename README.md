@@ -2,7 +2,7 @@
 
 Low-profile, push-fit replacement ducting for the **Neff V58NHQ4L0 venting induction hob** fitted in a **kitchen island**, where there isn't enough room behind the hob for Neff's own plinth ducting kit (it needs at least 100 mm; this design fits in **85 mm**).
 
-The duct runs from the hob's rear outlet, down the gap between the two back-to-back base units, along the floor of the plinth void, and out through a **centred grille slot in the kickboard**. It is printed in **ASA** on a Bambu Lab H2S (340 x 320 x 340 mm bed) and needs no glue: every joint is a 15 mm snap-fit spigot, and both the height and the floor run are adjustable in 5 mm clicks.
+The duct runs from the hob's rear outlet, down the gap between the two back-to-back base units, along the floor of the plinth void, and out through a **centred grille slot in the kickboard**. It is printed in **ASA** on a Bambu Lab H2S (340 x 320 x 340 mm bed) and needs no glue: every joint is a 15 mm snap-fit spigot, and both the height and the floor run are adjustable in 5 mm clicks. Every socket mouth and spigot tip has a lead-in chamfer, so the blind joints (made down the gap and inside the plinth void) find their own way in.
 
 ![Exploded view](images/exploded-view.png)
 
