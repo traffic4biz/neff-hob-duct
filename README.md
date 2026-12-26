@@ -42,7 +42,8 @@ Total about 2.8 kg of ASA (three 1 kg spools with some to spare).
 ## Printing (Bambu H2S, ASA)
 
 - 100% infill, 6 walls, 15 top and 15 bottom layers, 0.2 mm layers, **Standard** speed (not Sport).
-- Load each STL as it comes: the files are already the right way up.
+- Load each STL as it comes: the files are already the right way up **for printing**.
+- **Printing orientation is not the fitted orientation.** 03A, 03B, 06A and 06B print upside down: in Bambu Studio the spigot or tube is at the top, but when fitted it points DOWN (03A, 03B) or FORWARD (06A, 06B). Fitted rule: sockets and ridged sleeve ends face UP or to the REAR, spigots and tubes point DOWN or FORWARD.
 - **01 and 04** print on their sides and need supports (they have an internal roof).
 - **03A, 03B, 06A, 06B** are tall and hollow and stand on a 3 mm wall, so they can be knocked off the plate. Use a **3-layer raft with 5 mm initial layer expansion**, glue stick on a clean plate, bed at **100 C** (textured PEI), chamber closed and warmed for 10 - 15 minutes, supports **off**, one part per plate.
 - **05 flare halves** print flange down, no supports.
