@@ -28,7 +28,7 @@ Every part has its number and name engraved on an outside wall. The bottom elbow
 
 | File | Part | Qty | Approx. ASA |
 |---|---|---|---|
-| `01_Top_Elbow_Flat_Face.stl` | Top elbow - flat front face that the original Neff hob fitting's foam seals against; turns the air down | 1 | 440 g |
+| `01_Top_Elbow_Flat_Face.stl` | Top elbow - flat front face that the original Neff hob fitting's foam seals against; turns the air down | 1 | 392 g (as printed) |
 | *(not printed)* | The **original Neff fitting** supplied with the hob (45 mm spigot into the hob, 240 x 105 plate, 8 mm foam frame) | 1 | - |
 | `03A_Slider.stl` | Vertical slider - collar + sliding tube | 1 | 375 g |
 | `03B_Sleeve.stl` | Vertical sleeve - 13 click grooves, 5 mm apart (+-30 mm) | 1 | 600 g |
