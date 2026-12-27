@@ -14,7 +14,7 @@ Check your kitchen against these before printing:
 |---|---|
 | Hob | Neff V58NHQ4L0, outlet on the left as you face the kickboard |
 | Hob position | centred over the kickboard grille |
-| Space behind the hob | 85 mm |
+| Space behind the hob (hob rear face to rear unit wall) | 90 mm (Neff plate 5 + foam ~5 + top elbow 80) |
 | Gap between front and rear base units | about 100 mm, at least 90 mm at the base boards |
 | Front base unit depth | 525 mm (front of unit to back face of its rear wall) |
 | Kickboard | 15 mm thick, recessed 40 mm, grille slot about 501 x 65 mm |
@@ -28,7 +28,8 @@ Every part has its number and name engraved on an outside wall. The bottom elbow
 
 | File | Part | Qty | Approx. ASA |
 |---|---|---|---|
-| `01_Top_Elbow_with_Offset.stl` | Top elbow - plugs into the hob outlet, turns the air down | 1 | 405 g |
+| `01_Top_Elbow_Flat_Face.stl` | Top elbow - flat front face that the original Neff hob fitting's foam seals against; turns the air down | 1 | 440 g |
+| *(not printed)* | The **original Neff fitting** supplied with the hob (45 mm spigot into the hob, 240 x 105 plate, 8 mm foam frame) | 1 | - |
 | `03A_Slider.stl` | Vertical slider - collar + sliding tube | 1 | 375 g |
 | `03B_Sleeve.stl` | Vertical sleeve - 13 click grooves, 5 mm apart (+-30 mm) | 1 | 600 g |
 | `04_Bottom_Elbow.stl` | Bottom elbow - turns the air forward under the unit | 1 | 260 g |
@@ -56,7 +57,7 @@ Total about 2.8 kg of ASA (three 1 kg spools with some to spare).
 1. **Floor run** (kickboard off): tape 06A on to the bottom elbow's front spigot and slide the pair into the plinth void from the front, with the elbow socket up under the gap. Tape 06B to the flare, then slide the 06B sleeve on to the 06A tube until the flare sits flat against the kickboard line. Both offsets must step **towards the centre** - turning one over reverses its step.
 2. **03B**: lower it down the gap and push its spigot into the bottom elbow socket until it clicks. Check from the front that it is home and centred past the base boards.
 3. **01 + 03A**: tape 03A to the top elbow, lower the 03A tube into 03B, starting on the middle click.
-4. **Hob**: tilt it in on to the top elbow's 15 mm spigot. If it sits high or low, lift out the top elbow + 03A and move one or two clicks (5 mm each).
+4. **Hob**: push the original Neff fitting fully into the hob outlet, foam facing back, then lower the hob **straight down**. The foam rides over the lead-in lip on top of 01 and seals on its flat face (the 226 x 92 opening allows +-6 mm misalignment). If it doesn't line up, lift the hob, lift out 01 + 03A and move one or two clicks (5 mm each).
 5. Dry-run everything with the hob unplugged first. Foil-tape the joints you can reach; the 03A/03B slip joint needs none (the upper part sits inside the lower, so condensation runs inwards).
 
 Full details are in the `Drawings` folder:
